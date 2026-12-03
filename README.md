@@ -91,10 +91,6 @@ const trhgatu: Engineer = {
 &nbsp;
 <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=trhgatu&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=888888&text_color=C9D1D9&langs_count=6" alt="top languages" />
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=trhgatu&bg_color=0D1117&color=666666&line=444444&point=888888&area=true&area_color=1a1a1a&hide_border=true" width="95%" alt="activity graph" />
-
 </div>
 
 <br/>
