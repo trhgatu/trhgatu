@@ -75,7 +75,7 @@ const trhgatu: Engineer = {
 
 **Tools & Infra**
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,k8s,grafana,figma,postman,vscode&theme=dark" alt="tools and infra" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,k8s,grafana,postman,vscode&theme=dark" alt="tools and infra" />
 
 </div>
 
