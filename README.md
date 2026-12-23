@@ -116,10 +116,10 @@ const trhgatu: Engineer = {
 ```txt
 Total Time: 706 hrs
 
-TypeScript    503 hrs 24 mins       ████████████████▓░░░░░░░░   67.19 %
+TypeScript    503 hrs 24 mins       ████████████████▓░░░░░░░░   67.18 %
 JavaScript    70 hrs 47 mins        ██▒░░░░░░░░░░░░░░░░░░░░░░   09.45 %
 Markdown      63 hrs 33 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.48 %
-Other         43 hrs 12 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   05.77 %
+Other         43 hrs 22 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   05.79 %
 JSON          14 hrs 4 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.88 %
 ```
 
