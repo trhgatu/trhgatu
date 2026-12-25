@@ -114,12 +114,12 @@ const trhgatu: Engineer = {
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 706 hrs
+Total Time: 706 hrs 34 mins
 
-TypeScript    503 hrs 24 mins       ████████████████▓░░░░░░░░   67.18 %
-JavaScript    70 hrs 47 mins        ██▒░░░░░░░░░░░░░░░░░░░░░░   09.45 %
-Markdown      63 hrs 33 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.48 %
-Other         43 hrs 22 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   05.79 %
+TypeScript    503 hrs 58 mins       ████████████████▓░░░░░░░░   67.20 %
+JavaScript    70 hrs 47 mins        ██▒░░░░░░░░░░░░░░░░░░░░░░   09.44 %
+Markdown      63 hrs 33 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.47 %
+Other         43 hrs 26 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   05.79 %
 JSON          14 hrs 4 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.88 %
 ```
 
